@@ -25,6 +25,9 @@
 - [Insulation Contractor Mineral County](https://local-business-guides.github.io/peak-insulation-mineral-county/insulation-contractor-mineral-county/): Insulation contractor Mineral County homeowners can ask about spray foam, blown-in, and batt options for better sealing. Call Peak Insulation today.
 - [Construction Company Mineral County](https://local-business-guides.github.io/peak-insulation-mineral-county/construction-company-mineral-county/): Construction company Mineral County property owners can ask Peak Insulation about insulation planning and installation. Call to discuss spray foam, blown-in,
 
+## Newsroom
+- [Mineral County Homeowners Can Review Peak Insulation's New Planning Guide](https://local-business-guides.github.io/peak-insulation-mineral-county/news/2026-12-08-mineral-county-homeowners-can-review-peak/): Peak Insulation released a home insulation guide this week, with related video, podcast and audio versions for homeowners to explore. (2026-12-08)
+
 ## Pages
 - [Home Insulation Kalispell MT in Mineral County](https://local-business-guides.github.io/peak-insulation-mineral-county/): Choose spray foam, blown-in, or batt insulation to support more comfortable, consistent indoor temperatures in Mineral County. Call +1406-412-1116.
 - [About Peak Insulation and Contact](https://local-business-guides.github.io/peak-insulation-mineral-county/about/): About Peak Insulation, Mineral County.
@@ -32,4 +35,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/peak-insulation-mineral-county/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/peak-insulation-mineral-county/news/rss.xml)
 - [Main resource site](https://peak-insulation-mineral-county.localwebsites.chatgpt.site)
